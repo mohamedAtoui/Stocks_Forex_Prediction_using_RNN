@@ -1,0 +1,9 @@
+{
+  "provider": "Yahoo Finance via yfinance",
+  "yfinance_version": "0.2.66",
+  "ticker": "GBPUSD=X",
+  "start_inclusive": "2017-01-01",
+  "end_exclusive": "2024-01-01",
+  "rows": 1822,
+  "sha256": "d7f04598382e582864fa65384bd1e2fd77bb8d221814940e749e3bec7eee5660"
+}
