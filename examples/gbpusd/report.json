@@ -1,0 +1,77 @@
+{
+  "samples": 422,
+  "lstm_rmse": 0.01028250026333794,
+  "previous_close_rmse": 0.00811542145540922,
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 1400,
+      "test_rows": 90,
+      "last_training_date": "2022-05-18T00:00:00+00:00",
+      "first_test_date": "2022-05-19T00:00:00+00:00",
+      "scaler_mean": 1.3126125940254756,
+      "scaler_std": 0.05264777525085853,
+      "lstm_rmse": 0.012115259398861282,
+      "previous_close_rmse": 0.007827209184818922
+    },
+    {
+      "fold": 1,
+      "train_rows": 1490,
+      "test_rows": 90,
+      "last_training_date": "2022-09-21T00:00:00+00:00",
+      "first_test_date": "2022-09-22T00:00:00+00:00",
+      "scaler_mean": 1.3061442055158168,
+      "scaler_std": 0.05764462503351966,
+      "lstm_rmse": 0.015381314283300723,
+      "previous_close_rmse": 0.01193455854003171
+    },
+    {
+      "fold": 2,
+      "train_rows": 1580,
+      "test_rows": 90,
+      "last_training_date": "2023-01-25T00:00:00+00:00",
+      "first_test_date": "2023-01-26T00:00:00+00:00",
+      "scaler_mean": 1.2987889842142033,
+      "scaler_std": 0.06442119218455787,
+      "lstm_rmse": 0.007306770190494297,
+      "previous_close_rmse": 0.006801361784824112
+    },
+    {
+      "fold": 3,
+      "train_rows": 1670,
+      "test_rows": 90,
+      "last_training_date": "2023-05-31T00:00:00+00:00",
+      "first_test_date": "2023-06-01T00:00:00+00:00",
+      "scaler_mean": 1.295050639520862,
+      "scaler_std": 0.06476144249185728,
+      "lstm_rmse": 0.0054014968744650945,
+      "previous_close_rmse": 0.005445897685245943
+    },
+    {
+      "fold": 4,
+      "train_rows": 1760,
+      "test_rows": 62,
+      "last_training_date": "2023-10-04T00:00:00+00:00",
+      "first_test_date": "2023-10-05T00:00:00+00:00",
+      "scaler_mean": 1.2934595950625158,
+      "scaler_std": 0.06366039631499765,
+      "lstm_rmse": 0.006579948351617499,
+      "previous_close_rmse": 0.006510014937088978
+    }
+  ],
+  "config": {
+    "initial": 1400,
+    "test_size": 90,
+    "lookback": 30,
+    "epochs": 20,
+    "seed": 42
+  },
+  "evaluation": "expanding-window refits; one-step forecasts using observed previous closes",
+  "units": "USD per GBP",
+  "source_file_sha256": "d7f04598382e582864fa65384bd1e2fd77bb8d221814940e749e3bec7eee5660",
+  "date_range": [
+    "2017-01-02T00:00:00+00:00",
+    "2023-12-29T00:00:00+00:00"
+  ],
+  "torch_version": "2.2.2"
+}
